@@ -14,7 +14,7 @@ module crc16_checker #(
 
     logic   [15:0]  computed_crc;
 
-    always_ff @( posedge clk or negedge rst_n ) begin : blockName
+    always_ff @( posedge clk or negedge rst_n ) begin
         if (!rst_n) begin
             crc_valid <= 1'b0;
             crc_error <= 1'b0;
